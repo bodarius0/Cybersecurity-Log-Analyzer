@@ -38,6 +38,4 @@ IP addresses with repeated failed login attempts.
 
 ## Project Background
 
-Developed for COSC 236 at Towson University to demonstrate
-Java programming, data structures, recursion, file processing,
-and graphical interface development.
+Developed for class project
